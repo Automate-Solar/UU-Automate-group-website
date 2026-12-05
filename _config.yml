@@ -2,7 +2,8 @@ title: Research Hub
 tagline: Shared tools, tutorials and resources for the research group
 description: A central directory for experiment control, software, tutorials, protocols and useful group links.
 url: "https://automate-solar.github.io"
-baseurl: "/research-hub"
+baseurl: "/UU-Automate-group-website"
+
 markdown: kramdown
 permalink: pretty
 
