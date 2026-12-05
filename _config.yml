@@ -1,0 +1,14 @@
+title: Research Hub
+tagline: Shared tools, tutorials and resources for the research group
+description: A central directory for experiment control, software, tutorials, protocols and useful group links.
+url: "https://YOUR-USERNAME.github.io"
+baseurl: "/research-hub"
+markdown: kramdown
+permalink: pretty
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - vendor
+  - .github
