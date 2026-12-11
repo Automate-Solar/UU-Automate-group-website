@@ -1,9 +1,8 @@
-
 ---
 layout: default
 title: Home
 permalink: /
-description: A shared starting point for experiment control, software, tutorials, protocols and research group resources: /
+description: A shared starting point for experiment control, software, tutorials, protocols and research group #resources: /
 ---
 
 <section class="hero">
