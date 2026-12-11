@@ -7,7 +7,7 @@ description: A shared starting point for experiment control, software, tutorials
 
 <section class="hero">
   <p class="eyebrow">UU-Automate group · Shared resources</p>
-  <h1>Research Hub</h1>
+  <h1>UU-Automate</h1>
   <p class="lead">A central place to find the tools, experiment interfaces, tutorials, protocols and useful links used by our group.</p>
 </section>
 
@@ -23,7 +23,7 @@ description: A shared starting point for experiment control, software, tutorials
     </div>
     <div class="resource-card">
       <div class="card-top"><span class="card-icon">02</span><h3>NOMAD Oasis</h3></div>
-      <p>Experimental records, metadata, uploads and data exploration. Add the group's NOMAD URL.</p>
+      <p>Experimental records, metadata, uploads and data exploration. http://130.238.23.236/nomad-oasis/gui/about/information.</p>
     </div>
   </div>
 </section>
@@ -37,7 +37,7 @@ description: A shared starting point for experiment control, software, tutorials
     </a>
     <div class="resource-card">
       <div class="card-top"><span class="card-icon">04</span><h3>GitHub repositories</h3></div>
-      <p>Source code, issue tracking and version-controlled project resources. Add the group GitHub URL.</p>
+      <p>Source code, issue tracking and version-controlled project resources. https://github.com/Automate-Solar.</p>
     </div>
   </div>
 </section>
