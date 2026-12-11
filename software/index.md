@@ -21,7 +21,7 @@ Add links to maintained repositories and software documentation below. Include a
 
 ## Data and infrastructure
 
-- **NOMAD parser and schema tools** — add the repository and documentation.
+- **NOMAD parser and schema tools** — https://github.com/Automate-Solar/nomad-combinatorial-thin-film.
 - **Python environment/setup** — link to the group's installation instructions.
 
 ## Adding a tool

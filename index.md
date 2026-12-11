@@ -6,7 +6,7 @@ description: A shared starting point for experiment control, software, tutorials
 ---
 
 <section class="hero">
-  <p class="eyebrow">Research group · Shared resources</p>
+  <p class="eyebrow">UU-Automate group · Shared resources</p>
   <h1>Research Hub</h1>
   <p class="lead">A central place to find the tools, experiment interfaces, tutorials, protocols and useful links used by our group.</p>
 </section>
